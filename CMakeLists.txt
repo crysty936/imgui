@@ -14,6 +14,8 @@ set(source_files
 	backends/imgui_impl_opengl3.cpp
 	backends/imgui_impl_win32.h
 	backends/imgui_impl_win32.cpp
+	backends/imgui_impl_dx12.h
+	backends/imgui_impl_dx12.cpp	
 )
 
 add_library(imgui STATIC ${source_files})
